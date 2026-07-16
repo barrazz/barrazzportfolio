@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Yusuf Akbar Hazel Marwanda</title>
+    <!-- Menghubungkan ke file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+       <div class="avatar-container">
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/048/002/026/small_2x/confident-smiling-young-man-in-casual-shirt-indoors-perfect-for-corporate-professional-profile-and-marketing-photo.jpg" alt="Foto Profile">
+</div>
+        <div class="nama-container">
+            <!-- Elemen span dengan class typing-text untuk efek mengetik -->
+            <h1 class="nama"><span class="typing-text">Yusuf akbar hazel marwanda</span></h1>
+        </div>
+        <p class="sub-title">Student &bull; Web Developer &bull; UI Designer</p>
+        <button class="btn-hubungi" onclick="alert('Hubungi Saya diklik!')">Hubungi Saya</button>
+    </header>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#skill" class="nav-link">Skill</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+    </nav>
+
+    <!-- MAIN CONTAINER -->
+    <main class="main-container">
+        
+        <!-- LEFT CONTENT (Tentang & Skill) -->
+        <section class="content-left">
+            <div class="card">
+                <h2 class="card-title">Tentang Saya</h2>
+                <p class="card-text">
+                    Saya adalah siswa PPLG yang memiliki minat pada bidang pemrograman, desain web, dan teknologi digital. Saya suka mempelajari hal-hal baru dan terus mengembangkan kemampuan saya di dunia IT.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-box">
+                    <h4>HTML</h4>
+                    <p>Membuat struktur website</p>
+                </div>
+                <div class="skill-box">
+                    <h4>CSS</h4>
+                    <p>Mendesain website yang menarik</p>
+                </div>
+                <div class="skill-box">
+                    <h4>JavaScript</h4>
+                    <p>Membuat website interaktif</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RIGHT SIDEBAR (Informasi Jurusan) -->
+        <aside class="content-right">
+            <h3 class="sidebar-title">Informasi</h3>
+            <ul class="info-list">
+                <li class="info-item interactive-item" onclick="alert('Kamu mengklik negara ku indonesia!')">
+                    <span class="icon">🎓</span>
+                    <span class="icon">📍</span>
+                    <span>Indonesia</span>
+                </li>
+                <!-- Menggunakan class interactive-item agar ada efek membal saat diklik -->
+                <li class="info-item interactive-item" onclick="alert('Kamu mengklik Jurusan PPLG!')">
+                    <span class="icon">🎓</span>
+                    <span>Jurusan PPLG</span>
+                </li>
+                <li class="info-item interactive-item" onclick="alert('Kamu mengklik Web Development!')">
+                    <span class="icon">💻</span>
+                    <span>Web Development</span>
+                </li>
+            </ul>
+        </aside>
+
+    </main>
+
+</body>
+</html>
